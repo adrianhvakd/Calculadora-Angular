@@ -1,0 +1,14 @@
+.display{
+    background-color: #161616;
+    display:inline-table;
+    color: white;
+    border-radius: 10px;
+    width: 90%;
+    margin-top: 20px;
+    padding: 10px;
+}
+.display p{
+    text-align: right;
+    font-size: x-large;
+    margin: 0;
+}

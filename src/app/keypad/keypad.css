@@ -1,0 +1,52 @@
+/* Contenedor principal del teclado */
+.calculator-keyboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+/* Estilos para todos los botones */
+.calculator-keyboard button {
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #34495e;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.calculator-keyboard button:hover {
+    background-color: #4a5f7f;
+}
+
+.calculator-keyboard button:active {
+    transform: scale(0.95);
+}
+
+/* Botón C (Clear) */
+.calculator-keyboard button:nth-child(1) {
+    grid-column: span 1;
+    background-color: #0057d1;
+}
+
+.calculator-keyboard button:nth-child(1):hover,
+.calculator-keyboard button:nth-child(16):hover {
+    background-color: #0149ad;
+}
+
+/* Botón = (ocupa 2 filas) */
+.calculator-keyboard button:nth-child(16) {
+    grid-row: span 2;
+    background-color: #0057d1;
+}
+
+
+/* Botón 0 (ocupa 2 columnas) */
+.calculator-keyboard button:nth-child(17) {
+    grid-column: span 2;
+}

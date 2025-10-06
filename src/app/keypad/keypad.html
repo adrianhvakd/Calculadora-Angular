@@ -1,0 +1,23 @@
+<div class="calculator-keyboard">
+    <button (click)="limpiar()">C</button>
+    <button (click)="establecerOperacion('/')">/</button>
+    <button (click)="establecerOperacion('x')">x</button>
+    <button (click)="borrarUltimoDigito()"> <i class="material-icons">backspace</i></button>
+
+    <button (click)="ingresarNumero('7')">7</button>
+    <button (click)="ingresarNumero('8')">8</button>
+    <button (click)="ingresarNumero('9')">9</button>
+    <button (click)="establecerOperacion('-')">-</button>
+
+    <button (click)="ingresarNumero('4')">4</button>
+    <button (click)="ingresarNumero('5')">5</button>
+    <button (click)="ingresarNumero('6')">6</button>
+    <button (click)="establecerOperacion('+')">+</button>
+
+    <button (click)="ingresarNumero('1')">1</button>
+    <button (click)="ingresarNumero('2')">2</button>
+    <button (click)="ingresarNumero('3')">3</button>
+    <button (click)="obtenerResultado()">=</button>
+    <button (click)="ingresarNumero('0')">0</button>
+    <button (click)="ingresarDecimal()">.</button>
+</div>
